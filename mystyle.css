@@ -1,0 +1,139 @@
+  body{
+  margin:0;
+  min-height:100vh;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  font-family:Arial, sans-serif;
+  color:#fff;
+
+    background-color: #ffffff;
+    }
+.card{
+  width: min(700px, 90%); 
+  padding: 40px 36px;      
+  border: 1px solid rgba(0, 0, 0, 0.5);
+  border-radius: 16px;
+  background: linear-gradient(135deg, #000033, #000066);
+  box-shadow: 0 18px 50px rgba(0,0,0,0.6);
+  text-align: center;
+  color: #fff;
+}
+
+   .top-row {
+  display: flex;
+  gap: 15px; 
+}
+    a{ color:#fff; text-decoration:none; font-size:14px; }
+    a:hover{ text-decoration:underline; }
+    img{
+      width:260px;
+      height:auto;
+      display:block;
+      margin:6px auto 10px;
+    }
+    label{
+      display:block;
+      margin-top:10px;
+      font-size:14px;
+      text-align:left;
+    }
+    input{
+      width:100%;
+      padding:10px 12px;
+      margin-top:6px;
+      border-radius:10px;
+      border:1px solid rgba(255,255,255,0.25);
+      outline:none;
+    }
+    input[type="submit"]{
+      width:100%;
+      padding:10px 12px;
+      margin-top:14px;
+      border-radius:10px;
+      border:none;
+      background:#2314ff;
+      color:#fff;
+      cursor:pointer;
+      font-size:15px;
+    }
+	footer {
+  background-color:#000000;
+  padding:5px;       
+  font-size:12px;     
+  text-align:center;
+  width:100%;
+  position:fixed;
+  bottom:0;
+}
+    input[type="submit"]:hover{
+      background:#1a10c7;
+    }
+    footer{
+      margin-top:14px;
+      font-size:13px;
+      opacity:0.9;
+    }
+.dropbtn {
+  background: linear-gradient(135deg, #000033, #000066);
+  color: #fff;
+  padding: 12px 18px;
+  font-size: 14px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+.dropbtn {
+  background: #ffffff;
+  color: #000033;
+  padding: 16px 28px;
+  font-size: 16px;
+  font-weight: bold;
+  border: 2px solid #000033;
+  border-radius: 14px;
+  cursor: pointer;
+}
+
+.dropbtn:hover {
+  background: #000033;
+  color: #ffffff;
+}
+
+.dropdown-content {
+  display: none; 
+  position: absolute;
+  top: 110%;
+  left: 0;
+  min-width: 240px;
+  background: #000033;
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+.dropdown-content a {
+  color: #ffffff;
+  padding: 16px;
+  display: block;
+  text-decoration: none;
+}
+
+.dropdown-content a:hover {
+  background: #1a10c7;
+}
+
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+h1 { 
+ color: black;
+}
+

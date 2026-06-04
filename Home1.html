@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ITC</title>
+
+  <link rel="stylesheet" type="text/css" href="mystyle.css">
+</head>
+<body>
+ <div>  <script async defer crossorigin="anonymous" src="https://connect.facebook.net/en_US/sdk.js#xfbml=1&version=v25.0&appId=APP_ID"></script></div>
+<img src="file:///C:/xampp/htdocs/GA/logo.png" style="width:300px; height:auto;">
+   
+   
+<div id="fb-root"></div>
+  <div class="card">
+    <div class="top-row">
+
+    </div>
+	
+	
+
+  <form onsubmit="return checkLogin()">
+  <label for="username">Enter user name:</label>
+  <input id="username" type="text" name="username" placeholder="User name" required>
+
+  <label for="password">Enter password:</label>
+  <input id="password" type="password" name="password" placeholder="Password" required>
+
+  <input type="submit" value="Login">
+  <p id="error" style="color:red;"></p>
+</form>
+<script>
+function checkLogin() {
+  let user = document.getElementById("username").value;
+  let pass = document.getElementById("password").value;
+
+  let correctUser = "reema";
+  let correctPass = "1234";
+
+  if (user === correctUser && pass === correctPass) {
+    window.location.href = "http://localhost/Information1.php"; 
+    return false;
+  } else {
+    document.getElementById("error").innerHTML = "Wrong user name or password";
+    return false; 
+  }
+}
+</script>
+  </div>
+<div class="fb-page" data-href="https://www.facebook.com/facebook" data-tabs="timeline" data-width="" data-height="" data-small-header="false" data-adapt-container-width="true" data-hide-cover="false" data-show-facepile="true"><blockquote cite="https://www.facebook.com/facebook" class="fb-xfbml-parse-ignore"><a href="https://www.facebook.com/facebook">Facebook</a></blockquote></div>
+  <footer>
+  <h4>Follow us on</h4>
+        <div>  <a href="https://www.tiktok.com/@itfckhobar">  TikTok
+</a>
+<a href="https://www.linkedin.com/company/international-technical-female-college-alkhobar"> - Linkedin </a>  </div>
+</footer>
+	 
+   
+<h1>Video about the college</h1>
+<a href="https://www.youtube.com/watch?v=tykrMAT2Twg&source_ve_path=MTc4NDI0" target="_blank">
+  <img src="file:///C:/xampp/htdocs/GA/1.jpg"
+       width="300"
+       alt="YouTube Video">
+	   </a>
+
+</body>
+</html>
+
+
+
+
+	
